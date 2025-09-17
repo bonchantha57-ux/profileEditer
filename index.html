@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>កម្មវិធីបង្កើត CV |BORN CHANTHA</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&family=Lato:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <center><h3>Web Create By: BORN CHANTHA </h3></center>
+    <div id="loader" class="loader-hidden">
+        <div class="spinner"></div>
+        <p>កំពុងដំណើរការ...</p>
+    </div>
+    
+
+    <div class="container">
+        <div class="cv-form">
+            <div class="template-switcher">
+                <label>ជ្រើសរើសទម្រង់ CV:</label>
+                <button id="template-a-btn" class="active">ទម្រង់ទី ១</button>
+                <button id="template-b-btn">ទម្រង់ទី ២</button>
+                <button id="template-c-btn">ទម្រង់ទី ៣</button>
+            </div>
+            
+            <div class="download-section">
+                <button id="download-jpg-btn"><i class="fas fa-file-image"></i> Download JPG</button>
+                <button id="download-pdf-btn"><i class="fas fa-file-pdf"></i> Download PDF</button>
+            </div>
+
+            <h1><i class="fas fa-pen-to-square"></i> បំពេញព័ត៌មាន CV</h1>
+            
+            <h3><i class="fa-solid fa-user-tie"></i> ព័ត៌មានគោល</h3>
+             <div class="form-group">
+                <label for="image-input">រូបថត Profile</label>
+                <input type="file" id="image-input" accept="image/*">
+            </div>
+            <div class="form-group">
+                <label for="name-input">ឈ្មោះពេញ</label>
+                <input type="text" id="name-input" placeholder="ឧ. BORN CHANTHA">
+            </div>
+            <div class="form-group">
+                <label for="job-title-input">មុខតំណែង (សម្រាប់ទម្រង់ទី១ និង២)</label>
+                <input type="text" id="job-title-input" placeholder="ឧ. GRAPHIC & WEB DESIGNER">
+            </div>
+            <hr>
+            <h3><i class="fas fa-address-book"></i> ទំនាក់ទំនង</h3>
+            <div class="form-group">
+                <label for="phone-input">លេខទូរស័ព្ទ ១</label>
+                <input type="tel" id="phone-input" placeholder="ឧ. +855 11 111 111">
+            </div>
+             <div class="form-group">
+                <label for="phone2-input">លេខទូរស័ព្ទ ២ / Telegram</label>
+                <input type="tel" id="phone2-input" placeholder="ឧ. +855 11 111 11">
+            </div>
+            <div class="form-group">
+                <label for="email-input">អ៊ីមែល</label>
+                <input type="email" id="email-input" placeholder="ឧ. bornchanthagmail.com">
+            </div>
+            <div class="form-group">
+                <label for="address-input">អាសយដ្ឋាន</label>
+                <input type="text" id="address-input" placeholder="ឧ. Po khvit Village, Takeo Province">
+            </div>
+             <div class="form-group">
+                <label for="website-input">Facebook / Website</label>
+                <input type="text" id="website-input" placeholder="ឧ. Born Chantha">
+            </div>
+            <hr>
+            <h3><i class="fa-solid fa-circle-info"></i> ជីវប្រវត្តិ និង ព័ត៌មានផ្ទាល់ខ្លួន</h3>
+            <div class="form-grid">
+                <div class="form-group"><label for="dob-input">ថ្ងៃខែឆ្នាំកំណើត</label><input type="date" id="dob-input"></div>
+                <div class="form-group"><label for="nationality-input">សញ្ជាតិ</label><input type="text" id="nationality-input" placeholder="Cambodian"></div>
+                <div class="form-group"><label for="age-input">អាយុ</label><input type="number" id="age-input" placeholder="21"></div>
+                <div class="form-group"><label for="sex-input">ភេទ</label><select id="sex-input"><option value="Male">Male</option><option value="Female">Female</option></select></div>
+                <div class="form-group"><label for="height-input">កម្ពស់</label><input type="text" id="height-input" placeholder="1.65 cm"></div>
+                <div class="form-group"><label for="pob-input">ទីកន្លែងកំណើត</label><input type="text" id="pob-input" placeholder="Po khvit Village"></div>
+                <div class="form-group"><label for="marital-input">ស្ថានភាពអាពាហ៍ពិពាហ៍</label><input type="text" id="marital-input" placeholder="Single"></div>
+                <div class="form-group"><label for="health-input">សុខភាព</label><input type="text" id="health-input" placeholder="Good"></div>
+                <div class="form-group"><label for="religion-input">សាសនា</label><input type="text" id="religion-input" placeholder="Buddhism"></div>
+            </div>
+             <hr>
+
+            <h3><i class="fas fa-lightbulb"></i> ជំនាញ និង សមត្ថភាព (Abilities & Skills)</h3>
+            <div class="form-group">
+                <label>បន្ថែមសមត្ថភាព (បង្ហាញជាភាគរយ)</label>
+                <div class="skill-controls"><input type="text" id="skill-name-input" placeholder="ឈ្មោះជំនាញ (ឧ. Photoshop)"><input type="number" id="skill-level-input" placeholder="កម្រិត % (ឧ. 90)" min="0" max="100"><button type="button" id="add-skill-btn">បន្ថែម</button></div>
+                <div id="selected-skills-list" class="selected-items-list"></div>
+            </div>
+            <div class="form-group">
+                <label>ជំនាញកម្មវិធី (Software Skills - បង្ហាញជា Icon)</label>
+                <div class="software-skills-checkboxes">
+                    <label><input type="checkbox" name="software-skill" value="ps"> Photoshop</label>
+                    <label><input type="checkbox" name="software-skill" value="ai"> Illustrator</label>
+                    <label><input type="checkbox" name="software-skill" value="html"> HTML5</label>
+                    <label><input type="checkbox" name="software-skill" value="css"> CSS3</label>
+                    <label><input type="checkbox" name="software-skill" value="js"> JavaScript</label>
+                </div>
+            </div>
+
+            <h3><i class="fas fa-globe"></i> ភាសា (Languages)</h3>
+             <div class="form-group">
+                <div class="language-controls"><select id="language-select"></select><button type="button" id="add-language-btn">បន្ថែម</button></div>
+                <div id="selected-languages-list" class="selected-items-list"></div>
+            </div>
+            <h3><i class="fa-solid fa-heart"></i> ចំណូលចិត្ត (Passions)</h3>
+            <div class="form-group">
+                <textarea id="passions-input" rows="3" placeholder="Research, Music, Reading book"></textarea>
+            </div>
+            <hr>
+            <h3><i class="fas fa-graduation-cap"></i> ការសិក្សា (Education)</h3>
+            <div class="form-group"><textarea id="education-input" rows="5" placeholder="2018-2020 : Sok An Tunlap High School"></textarea></div>
+            <h3><i class="fas fa-briefcase"></i> បទពិសោធន៍ (Experience)</h3>
+            <div class="form-group"><textarea id="experience-input" rows="4" placeholder="2018-2020 Cameraman"></textarea></div>
+            <h3><i class="fas fa-user-check"></i> ព័ត៌មានអ្នក (References)</h3>
+             <div class="form-group"><textarea id="reference-input" rows="5" placeholder="DARWIN B. MAGANA&#10;Tel: +1-901-533-3390"></textarea></div>
+            <h3><i class="fas fa-user"></i> អំពីខ្ញុំ (About Me / Biography)</h3>
+            <div class="form-group"><textarea id="profile-input" rows="5" placeholder="សរសេរពិពណ៌នាខ្លីៗពីខ្លួនអ្នក..."></textarea></div>
+        </div>
+
+        <div class="cv-result-wrapper">
+            <div id="cv-result-container" class="cv-result template-a">
+                </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
